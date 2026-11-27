@@ -3,7 +3,11 @@
 .vscode/
 bin/
 obj/
+android/build/
+android/.build_version
+export_credentials.cfg
 *.user
 *.keystore
+*.jks
 *.apk
 *.aab
